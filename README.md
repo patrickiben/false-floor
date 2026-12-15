@@ -1,5 +1,11 @@
 # A False Floor
 
+Keep the same 150 cases and zero errors. How does the conclusion change as you count more comparisons?
+
+**[YouTube tutorial](https://youtu.be/ZxW35_v6McY)** · **[Educational companion (PDF)](https://github.com/patrickiben/false-floor/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/floor/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/floor/transcript.html)
+
+<a href="https://youtu.be/ZxW35_v6McY"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/f41bb95ceaf617689c6065fbbe698aeb86ec2109/docs/studies/floor/cover.png" width="448" alt="Watch Can Zero Errors Rule Out an Error Floor?"></a>
+
 **Current paper and reproducibility records (23 October 2026):**
 *A False Floor: Refuting Our Own Information-Limit Claim in a Lethal Identification Task*
 was submitted to PLOS ONE on 22 October 2026. Read the
